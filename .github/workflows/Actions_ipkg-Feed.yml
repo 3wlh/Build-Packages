@@ -75,10 +75,3 @@ jobs:
       with:
         repo_url: ${{ env.Repo }}
         repo_path: ${{ steps.feed.outputs.path }}
-        
-  jod_workflow: 
-    needs: jobs_feed
-    uses: ./.github/workflows/Actions_Remove_Workflow.yml
-    secrets: inherit
-    with:
-      reuse: true
