@@ -125,7 +125,7 @@ jobs:
   jod_build:
     name: Build Architecture ${{ matrix.arch }}
     needs: jod_initial
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     strategy:
       fail-fast: false
       matrix:
